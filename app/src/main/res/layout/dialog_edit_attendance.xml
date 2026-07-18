@@ -39,7 +39,7 @@
         <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
             android:orientation="horizontal" android:layout_marginBottom="16dp">
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:orientation="vertical" android:marginEnd="8dp">
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="8dp">
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                     android:text="Time In" android:textColor="@color/text_secondary" android:textSize="13sp"/>
                 <TextView android:id="@+id/tvTimeIn"
@@ -53,7 +53,7 @@
                     android:layout_marginTop="4dp"/>
             </LinearLayout>
             <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
-                android:layout_weight="1" android:orientation="vertical" android:marginStart="8dp">
+                android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                     android:text="Time Out" android:textColor="@color/text_secondary" android:textSize="13sp"/>
                 <TextView android:id="@+id/tvTimeOut"
